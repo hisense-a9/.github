@@ -16,8 +16,8 @@ related Android tooling.
 - [TWRP](https://github.com/hisense-a9/TWRP) — unofficial TWRP device tree for the A9.
 - [root](https://github.com/hisense-a9/root) — device information, bootloader, root, backup, recovery, and GSI guidance.
 - [patching](https://github.com/hisense-a9/patching) — patch `system.img` to add Hisense A9 E Ink features.
-- [otg-enable](https://github.com/hisense-a9/otg-enable) — enable USB-OTG at boot on rooted devices.
-- [termux-root-bridge](https://github.com/hisense-a9/termux-root-bridge) — manually confirmed Android-root commands from Ubuntu running in Termux/proot.
+- [otg-enable](https://github.com/hisense-a9/otg-enable) — enable USB-OTG at boot on rooted devices ([EN](https://github.com/hisense-a9/otg-enable/blob/master/README.md) · [DE](https://github.com/hisense-a9/otg-enable/blob/master/README.de.md) · [ES](https://github.com/hisense-a9/otg-enable/blob/master/README.es.md)).
+- [termux-root-bridge](https://github.com/hisense-a9/termux-root-bridge) — manually confirmed Android-root commands from Ubuntu running in Termux/proot ([EN](https://github.com/hisense-a9/termux-root-bridge/blob/master/README.md) · [DE](https://github.com/hisense-a9/termux-root-bridge/blob/master/README.de.md) · [ES](https://github.com/hisense-a9/termux-root-bridge/blob/master/README.es.md)).
 
 ### Android tools
 
