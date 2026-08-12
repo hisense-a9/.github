@@ -13,7 +13,7 @@ related Android tooling.
 
 ### Device and firmware
 
-- [android_device_hisense_HLTE556N](https://github.com/hisense-a9/android_device_hisense_HLTE556N) — unofficial TWRP device tree for the A9.
+- [TWRP](https://github.com/hisense-a9/TWRP) — unofficial TWRP device tree for the A9.
 - [root](https://github.com/hisense-a9/root) — device information, bootloader, root, backup, recovery, and GSI guidance.
 - [patching](https://github.com/hisense-a9/patching) — patch `system.img` to add Hisense A9 E Ink features.
 - [otg-enable](https://github.com/hisense-a9/otg-enable) — enable USB-OTG at boot on rooted devices.
@@ -27,7 +27,7 @@ related Android tooling.
 
 ## Start here
 
-- For device facts and recovery work, begin with the [TWRP device tree](https://github.com/hisense-a9/android_device_hisense_HLTE556N).
+- For device facts and recovery work, begin with the [TWRP device tree](https://github.com/hisense-a9/TWRP).
 - For unlocking, backup, root, and recovery procedures, read the [root and maintenance guide](https://github.com/hisense-a9/root).
 - For modifications, read each repository's warnings and verify the exact A9 firmware build before changing partitions or flashing images.
 
