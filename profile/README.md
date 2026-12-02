@@ -26,7 +26,7 @@ Android and Linux environments.
 
 | Repository | Description |
 | --- | --- |
-| [hisense-a9-kernel](https://github.com/hisense-a9/hisense-a9-kernel) | Mainline Linux kernel development for the Hisense A9, including device-specific patches, configuration fragments and bring-up tools. |
+| [kernel](https://github.com/hisense-a9/kernel) | Mainline Linux kernel development for the Hisense A9, including device-specific patches, configuration fragments and bring-up tools. |
 | [toolkit](https://github.com/hisense-a9/toolkit) | Device research, host-side utilities, backup and flashing scripts, EDL tooling, and Android/mainline Linux integration. |
 
 ### E Ink experience and Android utilities
@@ -63,7 +63,7 @@ Explore the wider initiative:
 
 - New to the Hisense A9? Begin with the [device information and maintenance guide](https://github.com/hisense-a9/information).
 - Interested in recovery or firmware? Explore [TWRP](https://github.com/hisense-a9/TWRP), [patching](https://github.com/hisense-a9/patching) and [package](https://github.com/hisense-a9/package).
-- Interested in native Linux? Start with the [toolkit](https://github.com/hisense-a9/toolkit) and [kernel](https://github.com/hisense-a9/hisense-a9-kernel) repositories.
+- Interested in native Linux? Start with the [toolkit](https://github.com/hisense-a9/toolkit) and [kernel](https://github.com/hisense-a9/kernel) repositories.
 - Want a more readable Android interface? Explore [palette](https://github.com/hisense-a9/palette) and [Ink Keyboard](https://github.com/hisense-a9/ink-keyboard).
 - Want to develop directly on your phone? Visit [Termux E-Paper](https://github.com/epaper-dev/termux).
 
